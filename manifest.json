@@ -1,0 +1,17 @@
+{
+  "name": "Sound Meter",
+  "short_name": "Sound Meter",
+  "description": "실시간 소음 데시벨 측정기 | Real-time Sound Level Meter",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1A1A2E",
+  "theme_color": "#1A1A2E",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
